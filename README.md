@@ -19,6 +19,7 @@
 ## Screen Recording & Live Demo
 
 - **Working Project Screen Recording (Google Drive):** `[Paste Your Google Drive Link Here — ensure sharing is set to "Anyone with the link can view"]`
+- **live project link:** https://kautilya-ai.ai.studio/
 - **Instant Walkthrough:** Launch the app and click **Try Demo Mode** on the landing page to explore a pre-populated student workspace (`Aarav Sharma — AI/ML Engineer`) with live Gemini integrations enabled.
 
 ---
