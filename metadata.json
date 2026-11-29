@@ -1,0 +1,6 @@
+{
+  "name": "Kautilya AI",
+  "description": "Think Strategically. Build Relentlessly. An AI-powered career strategy, skill assessment, gap analysis, adaptive roadmap, and mentorship platform inspired by Acharya Chanakya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
